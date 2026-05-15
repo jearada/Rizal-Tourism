@@ -1,0 +1,252 @@
+.RizalGIF{
+            background-image: url(Rizal\ Homepage\ BG.gif);
+            background-size: 100%;
+            background-repeat: no-repeat;
+            height: 650px;
+            font-family: Rockwell;
+            color: white;
+            font-size: 72px;
+            text-align: center;
+            text-shadow: 7px 7px 10px rgb(0, 0, 0, 0.5);
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        .NavBar{
+            background-color: #1866a3;
+            display: flex;
+            justify-content: center;
+            height: 72px;
+            padding-left: 20px;
+        }
+        .NavBarTitle{
+            font-family: Rockwell;
+            color: white;
+            text-shadow: 5px 5px 2px rgb(0, 0, 0, 0.1);
+            font-size: 31px;
+            padding-left: 10px;
+            margin-top: 20px;
+        }
+        .RizalLogo{
+            height: 58px;
+            width: auto;
+            margin-top: 6px;
+        }
+        body{
+            margin: 0%;
+            padding: 0%;
+            background-color: #f6f3e2;
+        }
+        .NavBarHyperlinks{
+            display: flex;
+            justify-content: center;
+            padding-right: 45px;
+            padding-left: 48%;
+            font-size: 18px;
+            color: white;
+            gap: 13px;
+        }
+        .HyperlinkButton{
+            background-color: #e5e9f3;
+            border: 8px solid #e5e9f3;
+            border-radius: 50px;
+            color: #0f172a;
+        }
+        .RizalTagline{
+            font-family: Rockwell;
+            color: white;
+            font-size: 30px;
+            text-shadow: 5px 5px 10px rgb(0, 0, 0, 0.3);
+        }
+        .hrNavBar{
+            background-color: rgb(58, 66, 119);
+            height: 4px;
+            margin: 0;
+            border: 0;
+        }
+        .HomepageHeading{
+            font-family: Georgia;
+            font-size: 30px;
+            font-weight: 700;
+            color: #0f172a;
+            letter-spacing: -0.5px;
+        }
+        .MarginLeftRight{
+            margin-left: 100px;
+            margin-right: 100px;
+        }
+        .CenturyGothic{
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 25px;
+            letter-spacing: 2px;
+            color: #1866a3;
+            font-weight: bold;
+            padding-top: 30px;
+        }
+        .Paragraph{
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            color: rgba(255, 255, 255, 1);
+            font-size: 18px;
+            text-align: justify;
+            text-shadow: 0px 2px 5px rgb(0, 0, 0, 1);
+        }
+        .ParagraphHeading{
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 25px;
+            letter-spacing: 2px;
+            color: #1866a3;
+            font-weight: bold;
+            padding-top: 20px;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+        .BoxContainer{
+            border: 2px solid #f6f3e2;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+            justify-content: center;
+            margin-left: -100px;
+            margin-right: -100px;
+        }
+        .TownBox{
+            height: 360px;
+            width: 337px;
+            border: 0.1px solid rgb(248, 250, 232);
+            border-radius: 10px;
+            box-shadow:  0px 5px 10px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+        .TownIMGS{
+            height: 279px;
+            width: 337px;
+            object-fit: cover;
+        }
+        .TownHeading{
+            font-family: Georgia;
+            font-size: 27px;
+            font-weight: 700;
+            color: #0f172a;
+            letter-spacing: -0.5px;
+            padding-top: 10px;
+            padding-left: 10px;
+        }
+        .TownBody{
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 13px;
+            letter-spacing: 2px;
+            color: #040f18;
+            font-weight: 200;
+            padding-left: 10px;
+            padding-top: 5px;
+        }
+        .SierraMadreMetroBGIMG{
+            background-image: url(sierra\ madre\ and\ metro.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            width: 580px;
+            height: 330px;
+            border: 0.1px solid rgb(248, 232, 232);
+            border-radius: 10px;
+            box-sizing: border-box;
+            font-family: Georgia;
+            font-size: 27px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-align: left;
+            color: #040f18;
+            text-shadow: 5px 5px 10px rgba(255, 255, 255, 0.3);
+            padding: 20px;
+            box-shadow:  0px 5px 10px rgba(0, 0, 0, 0.3);
+        }
+        .TextBoxIntro{
+            height: 290px;
+            width: 250px;
+            border: 0.1px solid rgb(248, 242, 232);
+            border-radius: 10px;
+            background-color: rgb(248, 250, 232);
+            font-family: Georgia;
+            font-size: 30px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-align: left;
+            color: #040f18;
+            text-shadow: 5px 5px 10px rgba(255, 255, 255, 0.3);
+            padding: 20px;
+            box-shadow:  0px 5px 10px rgba(0, 0, 0, 0.3);
+        }
+        .RichSecretsIMG{
+            background-image: url(trilogyy.png);
+            background-position: center;
+            height: 500px;
+            width: 1170px;
+            border: 3px solid rgb(248, 242, 232);
+            border-radius: 15px;
+            margin-left: 55px;
+        }
+        .MiniLogo{
+            width: 135px;
+            height: 72px;
+        }
+        .TextBoxPurpose{
+            height: 280px;
+            width: 300px;
+            border: 0.1px solid rgb(248, 242, 232);
+            border-radius: 10px;
+            background-color: rgb(248, 250, 232);
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 19px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-align: center;
+            color: #040f18;
+            text-shadow: 5px 5px 10px rgba(255, 255, 255, 0.3);
+            box-shadow:  5px 5px 10px rgba(0, 0, 0, 0.3);
+        }
+        .Footer{
+            background-color: #1866a3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 180px;
+            padding-left: 60px;
+            padding-right: 60px;
+            padding-top: 15px;
+            padding-bottom: 30px;
+            gap: 100px;
+        }
+        .TextBoxFooter{
+            height: fit-content;
+            width: 350px;
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 15px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            line-height: 22px;
+            text-align: left;
+            color: #040f18;
+        }
+        a{
+            text-decoration: none;
+            color: #040f18;
+        }
+        .NavTowns{
+            background-color: #e5e9f3;
+            display: flex;
+            justify-content: center;
+            height: 20px;
+            align-items: center;
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 15px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            line-height: 22px;
+        }
+        .NavTownHyperlinks{
+            display: flex;
+            justify-content: center;
+            font-size: 18px;
+            color: #1866a3;
+            gap: 22%;
+            text-shadow: 0px 5px 3px rgb(0, 0, 0, 0.1);
+        }

@@ -1,0 +1,372 @@
+        .NavBar{
+            background-color: #e5e9f3;
+            display: flex;
+            justify-content: center;
+            height: 72px;
+            padding-left: 20px;
+        }
+        .NavBarTitle{
+            font-family: Rockwell;
+            color: #1866a3;
+            text-shadow: 0px 5px 3px rgb(0, 0, 0, 0.1);
+            font-size: 31px;
+            padding-left: 20px;
+            margin-top: 20px;
+        }
+        .RizalLogo{
+            height: 58px;
+            width: auto;
+            margin-top: 6px;
+        }
+         body{
+            margin: 0%;
+            padding: 0%;
+            background-color: #f6f3e2;
+        }
+        .NavBarHyperlinks{
+            display: flex;
+            justify-content: center;
+            padding-right: 45px;
+            padding-left: 48%;
+            font-size: 18px;
+            color: #1866a3;
+            gap: 15px;
+            text-shadow: 0px 5px 3px rgb(0, 0, 0, 0.1);
+        }
+        .HyperlinkButton{
+            padding-top: 10px;
+            color: #1866a3;
+        }
+        .hrNavBar{
+            background-color: rgb(58, 66, 119);
+            height: 4px;
+            margin: 0;
+            border: 0;
+        }
+        .hrHeading{
+            background-color: rgb(58, 66, 119);
+            height: 4px;
+            margin: 0;
+            border: 0;
+        }
+        .LeftBox{
+            display: inline-block;
+            vertical-align: top;
+            width: 50%;
+            height: 652px;
+            object-fit: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            font-family: Rockwell;
+            color: white;
+            font-size: 44px;
+            text-align: center;
+            text-shadow: 0px 7px 10px rgb(0, 0, 0, 0.9);
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+        .RightBox{
+            display: inline-block;
+            vertical-align: top;
+            width: 49.5%;
+            height: 652px;
+            box-sizing: border-box;
+        }
+        .BoxContainer{
+            border: 2px solid #f6f3e2;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+            justify-content: center;
+        }
+        .TextBoxHistory{
+            height: 288px;
+            width: 630px;
+            border: 0.1px solid rgb(248, 242, 232);
+            border-radius: 20px;
+            background-color: rgb(248, 250, 232);
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 18px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-align: center;
+            color: #040f18;
+            text-shadow: 5px 5px 10px rgba(255, 255, 255, 0.3);
+            box-shadow:  0px 6px 10px rgba(83, 81, 199, 0.3);
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+        .MarginLeftRight{
+            margin-left: 90px;
+            margin-right: 90px;
+            padding-top: 30px;
+            padding-bottom: 50px;
+        }
+        .CenturyGothic{
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 25px;
+            letter-spacing: 2px;
+            color: #1866a3;
+            font-weight: bold;
+            padding-top: 10px;
+            text-align: justify;
+        }
+        .HomepageHeading{
+            font-family: Georgia;
+            font-size: 31px;
+            font-weight: 700;
+            color: #0f172a;
+            letter-spacing: -0.5px;
+        }
+        a{
+            text-decoration: none;
+            color: #040f18;
+        }
+        .ParagraphHeading{
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 22px;
+            letter-spacing: 2px;
+            color: #040f18;
+            font-weight: bold;
+            padding-top: 20px;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+        .HistoryHeading{
+            font-family: Georgia;
+            font-size: 22px;
+            font-weight: 700;
+            color: #0f172a;
+            letter-spacing: -0.5px;
+            padding-top: 10px;
+            padding-left: 10px;
+        }
+        .HistoryBody{
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 16px;
+            letter-spacing: 2px;
+            color: #040f18;
+            font-weight: normal;
+            padding-left: 10px;
+            padding-top: 5px;
+            text-align: center;
+        }
+        .CategoryImages{
+            height: auto;
+            width: 180px;
+        }
+        .HistoryImage{
+            height: 250px;
+            width: 230px;
+            object-fit: cover;
+            float: left;
+            border-radius: 20px;
+            margin: 20px;
+            margin-left: 25px;
+        }
+        .LeftImages{
+            float: left;
+            width: 540px;
+            height: 360px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 5px 5px 10px rgba(83, 81, 199, 0.3);
+        }
+         .RightImages{
+            float: right;
+            width: 600px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 5px 5px 10px rgba(83, 81, 199, 0.3);
+         }
+        .Paragraph{
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            color: #040f18;
+            font-size: 18px;
+            text-align: justify;
+            letter-spacing: 1px;
+        }
+        .TextBoxTradition{
+            height: 280px;
+            width: 432px;
+            border: 0.1px solid rgb(248, 242, 232);
+            border-radius: 10px;
+            background-color: rgb(248, 250, 232);
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 18px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-align: center;
+            color: #040f18;
+            text-shadow: 5px 5px 10px rgba(255, 255, 255, 0.3);
+            box-shadow:  0px 5px 10px rgba(83, 81, 199, 0.3);
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+        .TraditionImage{
+            height: 258px;
+            width: 180px;
+            object-fit: cover;
+            float: right;
+            padding: 10px;
+            border-radius: 25px;
+        }
+        .Footer{
+            background-color: #e5e9f3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 180px;
+            padding-left: 60px;
+            padding-right: 60px;
+            padding-top: 15px;
+            padding-bottom: 30px;
+            gap: 100px;
+        }
+        .TextBoxFooter{
+            height: fit-content;
+            width: 350px;
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 15px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            line-height: 22px;
+            text-align: left;
+            color: #040f18;
+        }
+        .FestivalPhotos{
+            background-position: 50%;
+            background-repeat: no-repeat;
+            height: 500px;
+            width: 1170px;
+            border: 3px solid rgb(248, 242, 232);
+            border-radius: 15px;
+            margin-left: 60px;
+            padding: 30px;
+        }
+        .FestivalHeading{
+            font-family: Georgia;
+            font-size: 55px;
+            font-weight: 700;
+            color: #e5e9f3;
+            text-shadow: 0px 7px 10px rgb(0, 0, 0, 0.9);
+            letter-spacing: -0.5px;
+            padding-top: 10px;
+        }
+        .FestivalParagraph{
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 20px;
+            text-align: justify;
+            letter-spacing: 1px;
+            color: white;
+            text-shadow: 0px 7px 10px rgb(0, 0, 0, 0.9);
+        }
+        .FlexContainer{
+            display: flex;
+            flex-wrap: wrap;
+            box-sizing: border-box;
+            gap: 20px;
+            justify-content: center;
+        }
+        .FestivalBox{
+            border: 2px solid #f6f3e2;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: start;
+            justify-content: center;
+            color: #040f18;
+            text-shadow: 5px 5px 10px rgba(255, 255, 255, 0.3);
+            box-shadow:  0px 5px 10px rgba(83, 81, 199, 0.3);
+            box-sizing: border-box;
+            width: 648px;
+            height: 567px;
+            overflow: hidden;
+        }
+        .BoxDelicacies{
+            height: 400px;
+            width: 280px;
+            border: 0.1px solid rgb(248, 242, 232);
+            border-radius: 15px;
+            background-color: rgb(248, 250, 232);
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-size: 17px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-align: center;
+            color: #040f18;
+            text-shadow: 5px 5px 10px rgba(255, 255, 255, 0.3);
+            box-shadow:  0px 5px 10px rgba(83, 81, 199, 0.3);
+            overflow: hidden;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .DelicacyPhoto{
+            width: 230px;
+            height: 165px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 1px solid #1866a3;
+            margin-bottom: 10px;
+        }
+        .ChurchesBox{
+            width: 1900px;
+            height: 350px;
+            display: flex;
+            align-items: flex-end;
+            box-sizing: border-box;
+            border-radius: 20px;
+        }
+        .ChurchPhotos{
+            border-radius: 10px;
+            width: 400px;
+            height: 350px;
+            object-fit: cover;
+        }
+        .TouristSpotsBox{
+            width: 420px;
+            height: 600px;
+            padding: 20px;
+            box-sizing: border-box;
+            font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-align: left;
+            color: #040f18;
+        }
+        .TouristSpotsPhoto{
+            width: 380px;
+            height: 300px;
+            border-radius: 30px;
+            object-fit: cover;
+        }
+        .TouristSpotsDescription{
+             font-family: "Century Gothic", CenturyGothic, sans-serif;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-align: left;
+            color: white;
+            background-color: #1866a3;
+            width: 380px;
+            height: 180px;
+            font-size: 15px;
+            border-radius: 20px;
+            padding: 10px;
+            text-align: justify;
+            box-sizing: border-box;
+        }
+        .TownHeadingIMG{
+            background-size: 100%;
+            background-repeat: no-repeat;
+            height: 650px;
+            font-family: Rockwell;
+            color: white;
+            font-size: 72px;
+            text-align: center;
+            text-shadow: 7px 7px 10px rgb(0, 0, 0, 0.5);
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
